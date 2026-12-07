@@ -1,0 +1,10 @@
+{
+  "feature": "control-escolar",
+  "action": "Launch con bun run local del commit 7b9c923 contra el núcleo del stack de pruebas (127.0.0.1:3191) en :3206; Doctor (GET /health y /manifest de la app); Drive de las filas de solo lectura del mapa de features/control-escolar.md; Cleanup con SIGTERM a dev-local",
+  "result": "Doctor pasa (health ok/ready, technicalId subject-control-escolar). subject-control-escolar.health GET /health vía app :3206: HTTP 200; subject-control-escolar.escuelas GET /escuelas vía núcleo /api/m (sesión interna semilla): HTTP 200 (sin sesión HTTP 401). Pasa.",
+  "artifacts": [
+    "evidence/control-escolar/doctor.json",
+    "evidence/control-escolar/health.json",
+    "evidence/control-escolar/escuelas.json"
+  ]
+}
