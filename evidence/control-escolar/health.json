@@ -1,0 +1,15 @@
+{
+  "id": "subject-control-escolar.health",
+  "ruta": "GET /health",
+  "esperado": "200, `status: \"ok\"`, `ready: true`, `service: \"subject-control-escolar\"`",
+  "muta": "no",
+  "via": "app :3206",
+  "status": 200,
+  "ms": 0,
+  "body": {
+    "status": "ok",
+    "service": "subject-control-escolar",
+    "ready": true,
+    "time": "2026-12-07T00:41:31.593Z"
+  }
+}
