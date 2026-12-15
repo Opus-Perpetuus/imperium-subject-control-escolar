@@ -8,6 +8,7 @@ Generado desde los glifos Coronium del monorepo
 - `<slug>-logo.svg` (sin contenedor) y `<slug>-logo-contenedor.svg`.
 - `png/`: 32, 64, 192 y 512 px de cada variante (rsvg-convert).
 - `src/logo/coronium-logo.ts`: ícono del manifiesto (`icon.paths`), usado en `src/subject.ts`.
+- `vendor/kit/src/icons/`: `subject-logo-glyphs.json` (sin contenedor) y `coronium-logo-glyphs.json` (las dos variantes), copiados tal cual del kit del monorepo (mismo commit), con `subject-logos.ts` y `subject-logo-geometry.mjs` al día.
 
 Regenerar:
 
