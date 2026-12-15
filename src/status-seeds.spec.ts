@@ -16,7 +16,7 @@ describe("status seeds", () => {
     expect(lista.status_fields).toEqual(["estado"]);
     expect(lista.options.map((o) => o.value)).toEqual(LISTA_ASISTENCIA_ESTADO_OPTIONS.map((o) => o.value));
     expect(
-      lista.options.every((o) => /^#[0-9a-f]{6}$/.test(o.color) && /^fas fa-[a-z0-9-]+$/.test(o.icon ?? "")),
+      lista.options.every((o) => /^#[0-9a-f]{6}$/.test(o.color) && /^[a-z][a-z0-9-]*$/.test(o.icon ?? "")),
     ).toBe(true);
     const reg = STATUS_OPTION_SEEDS[1]!;
     expect(reg.model_id).toBe("subject-control-escolar/registro-asistencias");

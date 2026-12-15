@@ -306,7 +306,7 @@ function bloque_firma(f: FirmaReporte): NoxUiNode {
         node("nox.input-hidden", { name: "t", value: f.token }),
         node("nox.input-signature", { name: "firma", label: "Firma de la madre, padre o tutor", required: true }),
         // El texto del botón va en el nodo: el formulario no lo lee de las props.
-        { ...node("nox.button", { icon: "fa-signature" }), text: "Enviar firma" } as NoxUiNode,
+        { ...node("nox.button", { icon: "vector-pen" }), text: "Enviar firma" } as NoxUiNode,
       ],
     ),
   ]);

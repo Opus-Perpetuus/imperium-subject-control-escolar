@@ -9,7 +9,7 @@ export const PAGE_LEAVES: Record<string, KirletManifestLeaf> = {
   "control-escolar.tipos-incidencia": {
     "kind": "crud",
     "appBase": "tipos-incidencia",
-    "icon": "fa-tags",
+    "icon": "tags",
     "listHeaders": {
       "es": {
         "name": "Nombre",
@@ -22,7 +22,7 @@ export const PAGE_LEAVES: Record<string, KirletManifestLeaf> = {
   "control-escolar.periodos-examen": {
     "kind": "crud",
     "appBase": "periodos-examen",
-    "icon": "fa-calendar-week",
+    "icon": "calendar-week",
     "listHeaders": {
       "es": {
         "name": "Nombre",
