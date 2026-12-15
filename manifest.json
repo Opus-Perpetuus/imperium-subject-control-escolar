@@ -324,7 +324,7 @@
       "leaf": {
         "kind": "crud",
         "appBase": "tipos-incidencia",
-        "icon": "fa-tags",
+        "icon": "tags",
         "listHeaders": {
           "es": {
             "name": "Nombre",
@@ -348,7 +348,7 @@
       "leaf": {
         "kind": "crud",
         "appBase": "periodos-examen",
-        "icon": "fa-calendar-week",
+        "icon": "calendar-week",
         "listHeaders": {
           "es": {
             "name": "Nombre",

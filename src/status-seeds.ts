@@ -27,15 +27,15 @@ function seed(model_id: string, field_name: string, options: StatusOption[]): St
 
 /** Renglón de lista de asistencia (mismo enum que ESTADOS_RENGLON). */
 export const LISTA_ASISTENCIA_ESTADO_OPTIONS: StatusOption[] = [
-  { value: "pendiente", label: "Pendiente", color: "#ffc107", icon: "fas fa-clock" },
-  { value: "presente", label: "Presente", color: "#198754", icon: "fas fa-check-circle" },
-  { value: "ausente", label: "Ausente", color: "#dc3545", icon: "fas fa-times-circle" },
+  { value: "pendiente", label: "Pendiente", color: "#ffc107", icon: "clock" },
+  { value: "presente", label: "Presente", color: "#198754", icon: "check-circle" },
+  { value: "ausente", label: "Ausente", color: "#dc3545", icon: "x-circle" },
 ];
 
 /** Pase de lista abierto/cerrado. */
 export const REGISTRO_ASISTENCIAS_ESTATUS_OPTIONS: StatusOption[] = [
-  { value: "abierta", label: "Abierta", color: "#0d6efd", icon: "fas fa-folder-open" },
-  { value: "cerrada", label: "Cerrada", color: "#6c757d", icon: "fas fa-lock" },
+  { value: "abierta", label: "Abierta", color: "#0d6efd", icon: "folder2-open" },
+  { value: "cerrada", label: "Cerrada", color: "#6c757d", icon: "lock" },
 ];
 
 export const STATUS_OPTION_SEEDS: StatusOptionSeed[] = [
