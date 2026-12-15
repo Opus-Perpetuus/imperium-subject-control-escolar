@@ -17,10 +17,12 @@ import { enlaces_compartidos_module } from "./modules/enlaces-compartidos/enlace
 import { periodos_examen_module } from "./modules/periodos-examen/periodos-examen.routes.ts";
 import { examenes_module } from "./modules/examenes/examenes.routes.ts";
 import { seed_demo } from "./seed.ts";
+import { CORONIUM_LOGO_ICON } from "./logo/coronium-logo.ts";
 
 export const SUBJECT = define_subject({
   id: "SUBJECT-control-escolar",
   name: "Control escolar",
+  icon: CORONIUM_LOGO_ICON,
   version: pkg.version,
   image: `ghcr.io/opus-perpetuus/subject-control-escolar:${pkg.version}`,
   compat: { nox: ">=13.83.0", kit: "^13.0.0" },
